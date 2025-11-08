@@ -5,9 +5,7 @@ Buatlah program yang menampilkan pola segitiga angka, seperti berikut:
 333
 4444
 55555
-*/b
-
-package Latihan.Looping;
+*/
 
 public class StudiKasus3 {
     public static void main(String[] args) {

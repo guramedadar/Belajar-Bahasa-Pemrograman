@@ -3,9 +3,7 @@ Buatlah program yang meminta pengguna memasukkan nilai-nilai ujian & menghitung 
 nilai tersebut. Program berhenti ketika pengguna memasukkan nilai -1.
 */
 
-package Latihan.Looping;
-
-import java.util.*;
+import java.util.Scanner;
 
 public class StudiKasus2 {
     public static void main(String[] args) {
@@ -16,7 +14,7 @@ public class StudiKasus2 {
         int total = 0;
  
         while (true) {
-            System.out.print("Masukkan nilai raport (ketik selesai untuk berhenti): ");
+            System.out.print("Masukkan nilai raport (ketik -1 untuk berhenti): ");
             nilai = sc.nextInt();
 
             if (nilai < 0) {
